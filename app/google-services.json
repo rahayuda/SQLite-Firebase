@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "564803969992",
+    "firebase_url": "https://firehouse-node-default-rtdb.firebaseio.com",
+    "project_id": "firehouse-node",
+    "storage_bucket": "firehouse-node.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564803969992:android:d640b695e8a1a7da3c16fd",
+        "android_client_info": {
+          "package_name": "com.example.sqlitefirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDabntj2b_VLbMirPXgUiWMrl0KsZvdThM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:564803969992:android:fb91208d4e0484193c16fd",
+        "android_client_info": {
+          "package_name": "com.example.synchronization"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDabntj2b_VLbMirPXgUiWMrl0KsZvdThM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
